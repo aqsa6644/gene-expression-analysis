@@ -3,7 +3,7 @@
 This is a beginner bioinformatics project where I analyzed the ALL/AML leukemia gene expression dataset using Python.
 
 ### 📊 Dataset
-ALL/AML Leukemia gene expression dataset from Golub et al. (1999), containing 7,129 genes and 38 samples. The "call" columns were dropped during cleaning.
+ALL/AML Leukemia gene expression dataset from Golub et al. (1999), containing 7,129 genes and 38 samples. The "call" columns were dropped during cleaning. To run the script, download data_set_ALL_AML_train.csv (Golub et al., 1999 leukemia dataset) and place it in the same folder as gene_expression_analysis.py
 
 ### 🛠️ Tools Used
 - Python
